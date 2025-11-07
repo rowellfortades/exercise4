@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnStandard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Click Me"
+        android:layout_marginBottom="20dp" />
+
+    <ImageButton
+        android:id="@+id/btnImage"
+        android:layout_width="500dp"
+        android:layout_height="500dp"
+        android:src="@drawable/image1"
+        android:contentDescription="@string/image_button"
+        android:background="@null"
+        android:layout_marginBottom="20dp"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true" />
+
+    <ToggleButton
+        android:id="@+id/toggleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textOn="TOGGLE ON"
+        android:textOff="TOGGLE OFF"
+        android:checked="false" />
+
+</LinearLayout>
